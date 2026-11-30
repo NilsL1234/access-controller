@@ -28,7 +28,7 @@ static uint32_t BlockCounterDisplayStartTick = 0U;
 static bool BlockCounterMessageDisplayed = false;
 
 // calibrate for convinant use
-static const uint32_t UIDValidationInterval = 100U;
+static const uint32_t UIDValidationInterval = 500U;
 static uint32_t UIDValidationStartTick = 0U;
 
 // Error handling
