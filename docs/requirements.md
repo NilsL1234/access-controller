@@ -74,7 +74,7 @@ Deviations between these requirements and the implementation are marked with **D
 - the authorized UIDs are stored in a whitelist in flash
 - only 4-byte UIDs are supported
 - an authorized UID starts the unlock process
-- **Deviation**: the definition of an access attempt requires the card to be removed between two attempts. This is not implemented. A card that stays in the reading area is read again after 100 ms and counts as a new access attempt.
+- **Deviation**: the definition of an access attempt requires the card to be removed between two attempts. This is not implemented. A card that stays in the reading area is read again after the read interval and counts as a new access attempt.
 
 ### 4.3 Door and Bolt
 
@@ -133,7 +133,7 @@ Values as implemented. They are design values and were not measured.
 
 | Item | Value |
 | --- | --- |
-| pause between two RFID read attempts | 100 ms |
+| pause between two RFID read attempts | max. 500 ms |
 | timeout for a card response | 20 ms |
 | SPI transfer timeout | 10 ms |
 | I²C transfer timeout | 50 ms |

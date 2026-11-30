@@ -78,7 +78,7 @@ The answer of the card is signalled by the reader's IRQ pin (PC2, EXTI2). The in
 | Return value | Meaning | Reaction of the access controller |
 | --- | --- | --- |
 | `MFRC522_OK` | attempt in progress | call again in the next loop |
-| `MFRC522_NO_UID_DETECTED` | attempt finished, no valid card | wait 100 ms, then start the next attempt |
+| `MFRC522_NO_UID_DETECTED` | attempt finished, no valid card | wait for the read interval (`UIDValidationInterval`), then start the next attempt |
 | `MFRC522_UID_DETECTED` | attempt finished, UID read | check the whitelist |
 | any other value | communication error with the reader | FAULT |
 
